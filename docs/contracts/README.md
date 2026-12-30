@@ -12,7 +12,7 @@
 
 > **One governed product system. Multiple consumption surfaces.**
 
-Humans discover governed infrastructure products through Storefront, Backstage, or APIs. Enterprise agents discover the **same** governed products through a bounded, read-only Model Context Protocol (MCP) discovery surface.
+Humans discover governed infrastructure products through Storefront, Backstage, or APIs. The target agent experience exposes the **same** products through read-only Model Context Protocol (MCP) discovery. This synthetic contract cannot submit an order. See [how Storefront informs future request interfaces](../GOVERNED-AGENTIC-INTEROPERABILITY.md#storefront-as-the-human-reference-experience).
 
 Both surfaces consume the same product contracts, lifecycle states, minimum security baselines, network profiles, EP-18 customer entitlements, cost classifications, input contracts, and evidence requirements. Neither surface exposes raw cloud primitives or implementation topology, and neither bypasses deterministic validation, human review, or governed realization.
 
