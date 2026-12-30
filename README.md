@@ -27,7 +27,7 @@ IPW is designed to connect customer need and investment to product definition, v
 
 ## Infrastructure is experienced as a product
 
-Application developers should order a finished infrastructure product—not assemble the raw cloud resources used to build it. The **InfrastructureProductWorks Storefront** is the human reference experience. Its forms and handoffs help product teams [validate the information each channel needs](docs/GOVERNED-AGENTIC-INTEROPERABILITY.md#storefront-as-the-human-reference-experience). Customers already invested in Backstage can use the **Backstage Storefront Adapter** against the same stable `InfrastructureProductOrder` contract, while Forge, Guard, GitHub governance, Crossplane, and the cloud providers handle the governed lifecycle behind that contract.
+Application developers should order a finished infrastructure product—not assemble the raw cloud resources used to build it. The **InfrastructureProductWorks Storefront** is the human reference experience. Its forms and handoffs help product teams [validate the information each channel needs](docs/GOVERNED-AGENTIC-INTEROPERABILITY.md). Customers already invested in Backstage can use the **Backstage Storefront Adapter** against the same stable `InfrastructureProductOrder` contract, while Forge, Guard, GitHub governance, Crossplane, and the cloud providers handle the governed lifecycle behind that contract.
 
 <p align="center">
   <img src="docs/assets/showcase/storefront-drive-thru.svg" alt="InfrastructureProductWorks Cloud Infrastructure Drive-Thru storefront: pick a product, configure bounded intent, validate the order contract, and enter governed review" width="1150"/>

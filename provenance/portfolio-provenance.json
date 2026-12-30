@@ -96,7 +96,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "df10f2c5f2cbd78c9135a00ce1a125ed05b29a11c84b62fe4ce445792540b1eb"
+      "sha256": "df8b65512e537c37ccf66e46d923c73b8b25baacabe00ce8e252332d1634c3b2"
     },
     {
       "path": "docs/assets/showcase/progressive-legacy-modernization.svg",
@@ -134,6 +134,6 @@
   "integrity": {
     "algorithm": "sha256",
     "canonicalization": "python-json-sort-keys-v1",
-    "digest": "9c9dbc7bd0f2657a7a9e4916ab0fc1cf56d31f855fb8c2386f340374b76c1540"
+    "digest": "2d1dda859061b20db1705a4df9e3966eebb140004a36e4064b66fca344d0cddd"
   }
 }
