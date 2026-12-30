@@ -19,6 +19,25 @@ The durable capability is **Governed Agentic Interoperability**. MCP is the firs
 
 This means Infrastructure Product Works does **not** expose Crossplane compositions, Terraform modules, provider resources, or other implementation objects as the consumer-facing product model.
 
+## Storefront as the human reference experience
+
+**Decision · 2026-12-30.** Use the Storefront to discover and test the information required at each step of a request. Product owners define supported choices. A client can render a form or ask a question without becoming the authority for the answer. Backstage remains an optional adapter. A separate agent catalog would duplicate rules, and replaying browser clicks would tie every client to the page layout.
+
+For a Cloud Foundation Environment development request, compare these steps across clients.
+
+| Step | What the client needs | What IPW must verify |
+| --- | --- | --- |
+| Discover | Eligible product, version, required inputs and allowed combinations | Resolve current eligibility and product state. Withhold restricted choices. |
+| Collect | Request name, application, business unit, owning team, cost center, cloud and region | Check supplied or suggested values against trusted context. Ask about missing values. Never infer approval from a team name. |
+| Request review | A complete, versioned order and a way to correlate a retry | Validate again before accepting. Reject unsupported regions, extra fields and unauthorized requests. A retry must not create a second order. |
+| Follow up | A scoped request reference, review status and available evidence | Verify caller access and evidence for that order. Report missing or stale evidence explicitly. A receipt alone cannot establish readiness. |
+
+The table defines acceptance criteria. The [discovery contract](contracts/README.md) remains read-only. Microsoft 365 Copilot ordering is planned. A GitHub Copilot test profile or synthetic agent result cannot establish that milestone. Verify each client and operation independently.
+
+For each change, compare one valid request and one denied request under equivalent permissions. Require identical product interpretation and policy outcomes, no side effects on denial and no evidence from another order. Document any operation a client cannot perform. Keep approval, modification and retirement separately authorized. If a new adapter fails, withdraw it and preserve the existing order and evidence for review.
+
+These decisions leave Terraform/OpenTofu-first delivery and optional Crossplane reconciliation behind the product boundary. They grant no additional runtime authority.
+
 ## Two MCP directions
 
 ### 1. Infrastructure Product Works as an MCP consumer
@@ -214,7 +233,7 @@ The capability is reconciled against existing portfolio work:
 - **Composite AI:** BYO-MCP is an input/tool interoperability mechanism for bounded intelligence, not an expansion of AI authority.
 - **Guard / Assurance:** MCP participation must preserve deterministic validation, provenance, custody, and authority attenuation.
 
-A later roadmap feature reconciliation may assign stable IDs before implementation begins. Until then, this document records architecture intent only and preserves the current 5-Objective, 47-KR, 15-Epic, 116-feature baseline.
+Use the [portfolio roadmap](https://infrastructureproductworks.com/portfolio/) for current planning scope and dated fallback information. This architecture decision does not change delivery status.
 
 ## Canonical wording for public surfaces
 
@@ -222,7 +241,7 @@ Use these statements consistently:
 
 > **One governed product system. Multiple consumption surfaces.**
 
-> **Storefront is the human product experience. MCP is the agent discovery surface. Both consume the same governed product catalog.**
+> **Storefront is the human reference experience. Planned MCP discovery uses the same governed catalog.**
 
 > **MCP is an interoperability protocol, not an infrastructure authority boundary.**
 

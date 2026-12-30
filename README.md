@@ -8,7 +8,7 @@
 
 <p align="center"><strong>IaaS is what we buy; infrastructure-as-a-product is what we build.</strong></p>
 
-<p align="center"><strong>Northstar Signal™ connects leadership outcomes to bounded product intent; Storefront is the product experience; authorized people decide; the product plane binds execution authority; the Customer Execution Layer reconciles exact authorized effects.</strong></p>
+<p align="center"><strong>Northstar Signal™ connects leadership outcomes to bounded product intent; Storefront is the human reference for product requests; authorized people decide; the product plane binds execution authority; the Customer Execution Layer reconciles exact authorized effects.</strong></p>
 
 <p align="center">Northstar Signal™ • Composite AI • Crossplane • InfrastructureProductWorks Storefront • Backstage adapter • GitHub governance • deterministic policy • multi-cloud evidence</p>
 
@@ -27,7 +27,7 @@ IPW is designed to connect customer need and investment to product definition, v
 
 ## Infrastructure is experienced as a product
 
-Application developers should order a finished infrastructure product—not assemble the raw cloud resources used to build it. The **InfrastructureProductWorks Storefront** is the canonical first-class product experience. Customers already invested in Backstage can use the **Backstage Storefront Adapter** against the same stable `InfrastructureProductOrder` contract, while Forge, Guard, GitHub governance, Crossplane, and the cloud providers handle the governed lifecycle behind that contract.
+Application developers should order a finished infrastructure product—not assemble the raw cloud resources used to build it. The **InfrastructureProductWorks Storefront** is the human reference experience. Its forms and handoffs help product teams [validate the information each channel needs](docs/GOVERNED-AGENTIC-INTEROPERABILITY.md#storefront-as-the-human-reference-experience). Customers already invested in Backstage can use the **Backstage Storefront Adapter** against the same stable `InfrastructureProductOrder` contract, while Forge, Guard, GitHub governance, Crossplane, and the cloud providers handle the governed lifecycle behind that contract.
 
 <p align="center">
   <img src="docs/assets/showcase/storefront-drive-thru.svg" alt="InfrastructureProductWorks Cloud Infrastructure Drive-Thru storefront: pick a product, configure bounded intent, validate the order contract, and enter governed review" width="1150"/>
@@ -35,7 +35,7 @@ Application developers should order a finished infrastructure product—not asse
 
 <p align="center"><em>Same great clouds. A better way to order.</em></p>
 
-The drive-thru is an **experience metaphor, not an authority model**. The consumer path is intentionally simple: **Pick product → Configure bounded intent → Contract validation → Governed review**. The bounded implementation is pinned in [Storefront protected-main evidence](docs/evidence/storefront-drive-thru-2026-09-11.md): Storefront `0.2.0` can create a digest-bound order and inspect an independently verified inert handoff, but it does not approve, merge, apply, deploy, provision, remediate, or transmit the order into an operational path by itself.
+The drive-thru is an **experience metaphor, not an authority model**. The consumer path is intentionally simple: **Pick product → Configure bounded intent → Contract validation → Governed review**. The September 2026 demonstration is pinned in [Storefront protected-main evidence](docs/evidence/storefront-drive-thru-2026-09-11.md): Storefront `0.2.0` can create a digest-bound order and inspect an independently verified inert handoff, but it does not approve, merge, apply, deploy, provision, remediate, or transmit the order into an operational path by itself.
 
 Only **Cloud Foundation Environment** is currently orderable through the first-class Storefront. Managed Interconnect, Data Platform Environment, Security Services, and Kubernetes Platform may appear as explicitly **Coming soon** product-direction cards; their presence in the experience is not a release, readiness, production, or authority claim.
 
@@ -142,7 +142,7 @@ The maintained reference architecture is intentionally small and opinionated:
 
 - **Northstar Signal™** connects leadership outcomes and bounded product intent to authorized backlog work, evidence, and measured outcomes.
 - **Infrastructure product contracts** define the stable consumer boundary.
-- **InfrastructureProductWorks Storefront** is the canonical first-class browse, configure, order, track, and handoff-inspection experience.
+- **InfrastructureProductWorks Storefront** shows how people browse, configure and track a request, and what another client would need to reproduce its handoff.
 - **Backstage Storefront Adapter** gives enterprises already using Backstage the same governed order contract without making Backstage the product boundary.
 - **The product control plane** binds governed product state, provenance, and authenticated execution authority without holding provider credentials.
 - **The Customer Execution Layer** owns provider-mutation preflight and execution authority inside the customer boundary.

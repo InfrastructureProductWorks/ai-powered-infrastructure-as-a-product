@@ -4,9 +4,9 @@
 
 The current architecture makes the **infrastructure product contract and governed product state** the stable product-control boundary. Provider mutation is delegated only through the customer-controlled execution boundary; Crossplane is the maintained reference reconciler inside that execution boundary, not the holder of product-plane approval or credential authority.
 
-Backstage is now represented through a separate bounded repository as the optional reference **storefront**. It is deliberately outside the control plane.
+Storefront is the [human reference experience](../GOVERNED-AGENTIC-INTEROPERABILITY.md#storefront-as-the-human-reference-experience). The Backstage adapter offers another route for the same order. Both sit outside the control plane.
 
-> **IaaS is what we buy; infrastructure-as-a-product is what we build. Backstage is where developers shop.**
+> **IaaS is what we buy; infrastructure-as-a-product is what we build. Developers request an outcome through a channel that supports the product contract.**
 
 ## Logical architecture
 
@@ -14,7 +14,7 @@ Backstage is now represented through a separate bounded repository as the option
 flowchart TB
   subgraph Experience[Consumer and Product Experience]
     DEV[Developer / product team]
-    STORE[Backstage storefront\nbrowse • configure • order • track]
+    STORE[Storefront or Backstage\nbrowse • configure • order • track]
     ALT[Other experience\nCLI • API • portal • conversation]
     ORDER[InfrastructureProductOrder]
     AI[Bounded composite AI]
@@ -78,7 +78,7 @@ flowchart TB
 
 ## Layer responsibilities
 
-### Experience layer — Backstage or another storefront
+### Experience layer — Storefront and optional adapters
 
 The experience layer lets a consumer discover, configure, order, and track an infrastructure product.
 
@@ -188,7 +188,7 @@ The storefront does not gain infrastructure authority merely because it initiate
 
 One external resource has one authoritative reconciler. Crossplane or another approved CEL execution engine may observe dependencies owned elsewhere, but the accelerator does not support active co-management.
 
-The same rule applies to experience systems: Backstage owns the storefront experience, not the cloud resource.
+The same rule applies to experience systems: the requesting channel presents choices and captures intent. It has no resource authority.
 
 ## GitHub role
 

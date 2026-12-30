@@ -96,7 +96,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "57594f1fde35aa1d644b8fc3a12fd9738a20f56bef922b5722fd3979a16b7b84"
+      "sha256": "df10f2c5f2cbd78c9135a00ce1a125ed05b29a11c84b62fe4ce445792540b1eb"
     },
     {
       "path": "docs/assets/showcase/progressive-legacy-modernization.svg",
@@ -116,7 +116,7 @@
     },
     {
       "path": "docs/poc-portfolio.md",
-      "sha256": "932e314ca59508a05a9b309b9763bdefc29256fe53dbd0103cb958bda36d2bab"
+      "sha256": "e3967bfb8944e81dca3f9ee7c671b4751344b16b46354a6fa5762d73ff6fac4f"
     },
     {
       "path": "provenance/portfolio-provenance.schema.json",
@@ -134,6 +134,6 @@
   "integrity": {
     "algorithm": "sha256",
     "canonicalization": "python-json-sort-keys-v1",
-    "digest": "586e11b0289c259201eb6e42d032b48d5369c8ad8a0c69351c42a619f673cf8a"
+    "digest": "9c9dbc7bd0f2657a7a9e4916ab0fc1cf56d31f855fb8c2386f340374b76c1540"
   }
 }

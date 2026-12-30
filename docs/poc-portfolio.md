@@ -2,7 +2,7 @@
 
 The program separates responsibilities into bounded repositories so each architectural claim can be tested independently without turning the program hub into another implementation monolith.
 
-> **IaaS is what we buy; infrastructure-as-a-product is what we build. Backstage is where developers shop.**
+> **IaaS is what we buy; infrastructure-as-a-product is what we build. Developers request an outcome through a channel that supports the product contract.**
 
 ```mermaid
 flowchart TB
@@ -108,7 +108,7 @@ The storefront:
 - hides Crossplane, ProviderConfig, cloud credentials, IAM JSON, Terraform/TFE, and composition internals; and
 - never becomes the provisioning control plane.
 
-The experience layer is therefore replaceable. The first-class Storefront is canonical, Backstage is a supported adapter, and a CLI, API, service portal, or conversational interface could submit the same product intent without changing the product-control-plane architecture.
+The experience layer is therefore replaceable. Storefront is the human reference, Backstage is a supported adapter, and a CLI, API, service portal, or conversational interface could submit the same product intent without changing the product-control-plane architecture.
 
 The storefront repository now also carries a bounded runtime smoke that starts an actual Backstage backend, registers the reference template in the Software Catalog, and executes `fetch:template` plus `publish:github:pull-request` through Backstage's supported dry-run path. That runtime evidence deliberately provides no real GitHub write credential and creates no real order PR.
 
@@ -142,7 +142,7 @@ The integrated consumer path is shown below. The current POC proof remains synth
 
 ```mermaid
 flowchart LR
-  DEV[Developer] --> STORE[Backstage storefront]
+  DEV[Developer] --> STORE[Storefront or Backstage]
   STORE --> ORDER[InfrastructureProductOrder]
   ORDER --> AI[Bounded Composite AI]
   AI --> POLICY[Deterministic validation]
@@ -219,4 +219,4 @@ See [POC Baseline Lineage](poc-baselines/README.md) for the frozen evidence hist
 
 ## Boundary principle
 
-> **The storefront is where the consumer shops. The product API defines what is being bought. Crossplane controls the product lifecycle. The cloud realizes it. Success is measured by developer outcomes, not infrastructure code volume.**
+> **Storefront demonstrates the request. The product contract defines the outcome. The product plane governs its lifecycle. Crossplane is one execution option. Success is measured by developer outcomes, not infrastructure code volume.**
